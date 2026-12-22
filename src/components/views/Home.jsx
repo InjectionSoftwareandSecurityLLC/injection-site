@@ -94,8 +94,8 @@ class HomeHeader extends Component{
                 //console.log("Status loop", status);
                 if(status.featured){
                     return(
-                        <a href={status.download_url} class="btn btn-default btn-lg">
-                        <Image src={status.featured_image} className="img-responsive" width="350" /></a>
+                        <a href={status.download_url} class="btn btn-default btn-lg" style={{ maxWidth: "100%" }}>
+                        <Image src={status.featured_image} className="img-responsive" width="700" style={{ maxWidth: "100%", maxHeight: "350px", objectFit: "contain" }} /></a>
                     );
                 }
                 return(true);
