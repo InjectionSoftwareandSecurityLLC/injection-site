@@ -67,6 +67,11 @@ export default class About extends Component {
                   Additionally we focus on security education content in the form of both comepletely free and paid professional content to train professionals in offensive security. Find our content at the links below:
                   <br />
                   <br />
+                  Offensive Security Programming Udemy Course:
+                  <br />
+                  <a href="https://www.udemy.com/course/offensive-security-programming/">https://www.udemy.com/course/offensive-security-programming/</a>
+                  <br />
+                  <br />
                   Offensive Security Engineering Udemy Course:
                   <br />
                   <a href="https://www.udemy.com/course/offensive-security-engineering/">https://www.udemy.com/course/offensive-security-engineering/</a>
