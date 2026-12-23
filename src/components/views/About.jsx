@@ -67,6 +67,11 @@ export default class About extends Component {
                   Additionally we focus on security education content in the form of both comepletely free and paid professional content to train professionals in offensive security. Find our content at the links below:
                   <br />
                   <br />
+                  Red Team Engineering Book (No Starch Press):
+                  <br />
+                  <a href="https://nostarch.com/red-team-engineering">https://nostarch.com/red-team-engineering</a>
+                  <br />
+                  <br />
                   Offensive Security Programming Udemy Course:
                   <br />
                   <a href="https://www.udemy.com/course/offensive-security-programming/">https://www.udemy.com/course/offensive-security-programming/</a>
